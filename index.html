@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gurutvakarshan ’26 | SLTIET Rajkot</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Gurutvakarshan ’26 - College level tech fest by SLTIET Rajkot. Explore Tech, Non-Tech and Tournament events. Enroll online/offline." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-box">
+      <div class="spinner-border text-light" role="status"></div>
+      <div class="preloader-text mt-3">Loading Gurutvakarshan ’26...</div>
+      <div class="preloader-subtext">Please wait</div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <div class="logo-circle">
+          <img src="asset/logo.jpeg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+          <span class="logo-fallback">G</span>
+        </div>
+        <span class="fw-bold">Gurutvakarshan ’26</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tech">Tech</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nontech">Non-Tech</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tournament">Tournament</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="ms-lg-3 mt-3 mt-lg-0 d-flex gap-2">
+          <a id="navEnrollBtn" class="btn btn-primary btn-sm px-3" href="#" target="_blank">
+            Enroll Now
+          </a>
+          <a id="navArenaBtn" class="btn btn-outline-light btn-sm px-3" target="_blank" href="#">
+            Game Arena
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-10 mx-auto text-center">
+
+          <div class="badge-row mb-3 reveal">
+            <span class="badge soft-badge"><i class="bi bi-geo-alt"></i> SLTIET, Rajkot</span>
+            <span class="badge soft-badge"><i class="bi bi-building"></i> Mahatma Gandhi Charitable Trust</span>
+            <span class="badge soft-badge"><i class="bi bi-lightning-charge"></i> College Level Tech Fest</span>
+          </div>
+
+          <h1 class="display-4 fw-bold hero-title reveal">Gurutvakarshan ’26</h1>
+          <p class="lead hero-subtitle reveal">College level tech fest</p>
+          <p class="text-white-50 mb-4 reveal">Expected: <b>6–7 Feb 2026</b></p>
+
+          <!-- Countdown -->
+          <div class="countdown-wrap mx-auto reveal">
+            <div class="count-item">
+              <div class="count-num" id="days">00</div>
+              <div class="count-label">Days</div>
+            </div>
+            <div class="count-item">
+              <div class="count-num" id="hours">00</div>
+              <div class="count-label">Hours</div>
+            </div>
+            <div class="count-item">
+              <div class="count-num" id="minutes">00</div>
+              <div class="count-label">Min</div>
+            </div>
+            <div class="count-item">
+              <div class="count-num" id="seconds">00</div>
+              <div class="count-label">Sec</div>
+            </div>
+          </div>
+
+          <p id="countdownNote" class="text-white-50 mt-3 mb-4 reveal"></p>
+
+          <!-- CTA Buttons -->
+          <div class="d-flex gap-3 justify-content-center flex-wrap reveal">
+            <a id="enrollBtn" href="#" class="btn btn-primary btn-lg px-4" target="_blank">
+              <i class="bi bi-pencil-square me-1"></i> Enroll Now
+            </a>
+            <a id="arenaBtn" href="#" class="btn btn-outline-light btn-lg px-4" target="_blank">
+              <i class="bi bi-controller me-1"></i> Game Arena
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="row g-3 mt-5 justify-content-center">
+            <div class="col-6 col-md-3 reveal">
+              <div class="stat-card">10+ Events</div>
+            </div>
+            <div class="col-6 col-md-3 reveal">
+              <div class="stat-card">Ticket System</div>
+            </div>
+            <div class="col-6 col-md-3 reveal">
+              <div class="stat-card">Tournament Arena</div>
+            </div>
+            <div class="col-6 col-md-3 reveal">
+              <div class="stat-card">E-Certificate</div>
+            </div>
+          </div>
+
+          <div class="poster-box mt-5 reveal">
+            <img src="asset/poster.jpeg" alt="Gurutvakarshan ’26 Poster" class="poster-img">
+          </div>
+          
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">About the Event</h2>
+        <p class="text-muted mb-0">Explore technology, creativity, and teamwork with exciting challenges.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-7 reveal">
+          <div class="card shadow-sm border-0 p-4 h-100">
+            <h5 class="fw-bold">About Gurutvakarshan ’26</h5>
+            <p class="text-muted mb-0">
+              Gurutvakarshan ’26 is a college level tech fest organized by
+              Shri Labhubhai Trivedi Institute Of Engineering & Technology (SLTIET), Rajkot under
+              Mahatma Gandhi Charitable Trust. It brings tech competitions, non-tech fun events,
+              and tournaments where students can showcase skills, compete, and enjoy.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="row g-3">
+            <div class="col-6 reveal">
+              <div class="info-card">
+                <div class="info-title">Location</div>
+                <div class="info-value">SLTIET, Rajkot</div>
+              </div>
+            </div>
+            <div class="col-6 reveal">
+              <div class="info-card">
+                <div class="info-title">Participants</div>
+                <div class="info-value">Inter-College</div>
+              </div>
+            </div>
+            <div class="col-6 reveal">
+              <div class="info-card">
+                <div class="info-title">Total Events</div>
+                <div class="info-value">Tech + Non-Tech + Tournament</div>
+              </div>
+            </div>
+            <div class="col-6 reveal">
+              <div class="info-card">
+                <div class="info-title">Fest Type</div>
+                <div class="info-value">Tech Fest</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== HIGHLIGHTS ===================== -->
+  <section id="highlights" class="section bg-soft">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Highlights</h2>
+        <p class="text-muted mb-0">What makes Gurutvakarshan ’26 special</p>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="highlight-card">
+            <h5>Tech Competitions</h5>
+            <p>Exciting challenges to test your technical knowledge and skills.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="highlight-card">
+            <h5>Non-Tech Fun Zone</h5>
+            <p>Creative and entertainment events beyond just technology.</p>
+          </div>
+        </div>
+
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="highlight-card">
+            <h5>Tournament</h5>
+            <p>Tournament section includes <b>Game Arena</b> and competitive matches.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="highlight-card">
+            <h5>Quick Registration</h5>
+            <p>Online (UPI/QR) and Offline (Campus Desk) registration available.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="highlight-card">
+            <h5>Vibrant Vision (Business Shop)</h5>
+            <p>Business/shop corner with stalls and creative showcases.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TICKETS / REGISTRATION RULES ===================== -->
+  <section id="tickets" class="section">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Tickets & Registration</h2>
+        <p class="text-muted mb-0">Clear rules so visitors don’t get confused.</p>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-lg-6 reveal">
+          <div class="event-card h-100">
+            <h5 class="fw-bold mb-2"><i class="bi bi-cpu me-2"></i>Tech Ticket</h5>
+            <p class="text-muted mb-3"><b>₹50 per person</b></p>
+            <ul class="mb-0">
+              <li>Access to all <b>5 Tech Events</b></li>
+              <li><b>1 attempt</b> per event (per person/team)</li>
+              <li>Valid for <b>both days</b> until all 5 tech events are played</li>
+              <li>To play Non-Tech events, separate Non-Tech ticket required</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal">
+          <div class="event-card h-100">
+            <h5 class="fw-bold mb-2"><i class="bi bi-emoji-laughing me-2"></i>Non-Tech Ticket</h5>
+            <p class="text-muted mb-3"><b>₹50 per person</b></p>
+            <ul class="mb-0">
+              <li>Access to all <b>5 Non-Tech Events</b> (includes <b>LAN Game</b>)</li>
+              <li><b>1 attempt</b> per event (per person/team)</li>
+              <li>Valid for <b>both days</b> until all 5 non-tech events are played</li>
+              <li>To play Tech events, separate Tech ticket required</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 reveal">
+          <div class="card border-0 shadow-sm p-4">
+            <h6 class="fw-bold mb-2">Registration & Payment</h6>
+            <ul class="mb-0">
+              <li><b>Online Registration:</b> UPI / QR Code</li>
+              <li><b>Offline Registration:</b> Campus Desk (Cash)</li>
+              <li><b>Refund Policy:</b> No refund under any condition</li>
+              <li><b>Ticket Validity:</b> Ticket expires after completing all 5 events</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TECH EVENTS ===================== -->
+  <section id="tech" class="section">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Tech Events</h2>
+        <p class="text-muted mb-0">Explore the competitions and showcase your skills.</p>
+      </div>
+
+      <div id="techEvents" class="row g-3"></div>
+    </div>
+  </section>
+
+  <!-- ===================== NON-TECH EVENTS ===================== -->
+  <section id="nontech" class="section bg-soft">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Non-Tech Events</h2>
+        <p class="text-muted mb-0">Enjoy the fun activities and challenges!</p>
+      </div>
+
+      <div id="nonTechEvents" class="row g-3"></div>
+    </div>
+  </section>
+
+  <!-- ===================== TOURNAMENT ===================== -->
+  <section id="tournament" class="section">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Tournament</h2>
+        <p class="text-muted mb-0">Competitive matches and Game Arena tournaments.</p>
+      </div>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-10 col-lg-7 reveal">
+          <div class="event-card h-100">
+            <div class="d-flex justify-content-between align-items-start">
+              <div>
+                <h5 class="fw-bold mb-1">Game Arena Tournament</h5>
+                <p class="text-muted mb-3">
+                  Separate tournament registration available for BGMI, Free Fire and more.
+                </p>
+              </div>
+              <span class="pill">Tournament</span>
+            </div>
+
+            <div class="ticket-box mb-3">
+              <div><b>BGMI:</b> ₹500 / squad (Custom Room)</div>
+              <div><b>Free Fire:</b> ₹300 / squad (Custom Room)</div>
+              <div><b>Minecraft & Xbox Sensor Game:</b> On the spot</div>
+            </div>
+
+            <div class="d-grid gap-2">
+              <a href="#" class="btn btn-primary" target="_blank" id="arenaVisitBtn">
+                <i class="bi bi-trophy me-1"></i> Visit Tournament / Game Arena
+              </a>
+            </div>
+
+            <div class="mt-3 small text-muted">
+              <i class="bi bi-info-circle me-1"></i> Tournament matches are based on custom rooms. Final rules will be announced on the spot.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section bg-soft">
+    <div class="container">
+      <div class="section-title text-center mb-4 reveal">
+        <h2 class="fw-bold">Contact / Help</h2>
+        <p class="text-muted mb-0">For any query contact coordinators (9AM–5PM)</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9 reveal">
+          <div class="card border-0 shadow-sm p-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="contact-item">
+                  <div class="contact-label">College Name</div>
+                  <div class="contact-value">Shri Labhubhai Trivedi Institute Of Engineering & Technology</div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="contact-item">
+                  <div class="contact-label">City</div>
+                  <div class="contact-value">Rajkot</div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="contact-item">
+                  <div class="contact-label">Email Address</div>
+                  <div class="contact-value"><a href="mailto:karanvaya2008@gmail.com" class="contact-link">karanvaya2008@gmail.com</a></div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="contact-item">
+                  <div class="contact-label">Tech Events Coordinator</div>
+              
+                  <div class="d-flex flex-column flex-sm-row gap-1 gap-sm-2 align-items-start align-items-sm-center">
+                    <span class="fw-bold">Harshil Vispara</span>
+                    <span class="text-muted d-none d-sm-inline">-</span>
+              
+                    <a href="tel:+918799126286" class="contact-link">
+                      +91 8799126286
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="contact-item">
+                  <div class="contact-label">Non-Tech Events Coordinator</div>
+              
+                  <div class="d-flex flex-column flex-sm-row gap-1 gap-sm-2 align-items-start align-items-sm-center">
+                    <span class="fw-bold">Karan Vaya</span>
+                    <span class="text-muted d-none d-sm-inline">-</span>
+              
+                    <a href="tel:+916351478074" class="contact-link">
+                      +91 6351478074
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 mt-2 text-center">
+                <a class="btn btn-success w-100 w-sm-auto px-4" href="https://wa.me/916351478074" target="_blank">
+                  <i class="bi bi-whatsapp me-1"></i> WhatsApp Help
+                </a>
+              </div>
+              
+
+              <div class="col-12 mt-3">
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                  <a class="social-btn" target="_blank" href="#" id="instaLink" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a class="social-btn" target="_blank" href="#" id="fbLink" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                  </a>
+                </div>
+              </div>
+              
+
+              <div class="col-12 mt-3">
+                <div class="alert alert-dark d-flex align-items-center justify-content-center gap-2 mb-0 text-center">
+                  <i class="bi bi-award"></i>
+                  <span class="fw-semibold">E-Certificate will be provided to all participants</span>
+                </div>
+              </div>
+              
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p class="mb-1">© 2026 <b>Gurutvakarshan ’26</b></p>
+      <p class="mb-0 text-white-50">SLTIET — Mahatma Gandhi Charitable Trust</p>
+    </div>
+  </footer>
+
+  <!-- ===================== EVENT DETAILS MODAL ===================== -->
+  <div class="modal fade" id="eventModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-dark">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold" id="modalTitle">Event Details</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <p class="text-white-50 mb-3" id="modalDesc"></p>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Rules</div>
+                <div class="detail-value" id="modalRules"></div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Team Size</div>
+                <div class="detail-value" id="modalTeam"></div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Duration</div>
+                <div class="detail-value" id="modalDuration"></div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Fees</div>
+                <div class="detail-value" id="modalFees"></div>
+              </div>
+            </div>
+
+            <!-- Added -->
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Ticket Required</div>
+                <div class="detail-value" id="modalTicket"></div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="detail-box">
+                <div class="detail-label">Registration</div>
+                <div class="detail-value" id="modalReg"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-warning mt-4 mb-0">
+            <b>Note:</b> Details are subject to change. Final rules will be updated after approval.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Back To Top -->
+  <button id="backToTop" class="back-to-top" title="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
